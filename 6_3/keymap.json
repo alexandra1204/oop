@@ -1,0 +1,38 @@
+{
+  "a": [
+    "PrintCharCommand",
+    [
+      "a"
+    ]
+  ],
+  "b": [
+    "PrintCharCommand",
+    [
+      "b"
+    ]
+  ],
+  "c": [
+    "PrintCharCommand",
+    [
+      "c"
+    ]
+  ],
+  "d": [
+    "PrintCharCommand",
+    [
+      "d"
+    ]
+  ],
+  "ctrl++": [
+    "VolumeUpCommand",
+    []
+  ],
+  "ctrl+-": [
+    "VolumeDownCommand",
+    []
+  ],
+  "ctrl+p": [
+    "MediaPlayerCommand",
+    []
+  ]
+}

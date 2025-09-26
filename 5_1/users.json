@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "A",
+    "login": "a",
+    "password": "123",
+    "email": "aaaa@newmail.com",
+    "address": null,
+    "sort_index": "A"
+  },
+  {
+    "id": 2,
+    "name": "User",
+    "login": "user",
+    "password": "456",
+    "email": null,
+    "address": null,
+    "sort_index": "User"
+  }
+]
